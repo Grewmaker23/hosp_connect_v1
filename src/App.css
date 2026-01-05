@@ -1,0 +1,99 @@
+/* src/App.css */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  color: #e2e8f0;
+}
+
+.app-wrapper {
+  min-height: 100vh;
+}
+
+/* Background for the login page */
+.auth-background {
+  background-image: url('./assets/kerala-background.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+/* Solid background for all dashboards */
+.dashboard-background {
+  background-color: #1a202c;
+}
+
+.app-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem;
+}
+
+/* --- Loading Spinner --- */
+.loading-spinner-overlay { display: flex; justify-content: center; align-items: center; height: 100vh; background-color: #1a202c;}
+.loading-spinner { border: 4px solid #4a5568; border-top: 4px solid #1193d4; border-radius: 50%; width: 50px; height: 50px; animation: spin 1s linear infinite; }
+@keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+
+/* --- Auth Page --- */
+.auth-page-container { display: flex; align-items: center; justify-content: center; min-height: 100vh; padding: 2rem; }
+
+/* --- THIS IS THE RESTORED FROSTED GLASS STYLE --- */
+.auth-card {
+  width: 100%;
+  max-width: 450px;
+  background-color: rgba(26, 32, 44, 0.7); /* Dark semi-transparent background */
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px); /* For Safari */
+  padding: 2.5rem;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.1); /* Subtle border for the glass effect */
+  text-align: center;
+}
+
+.auth-tabs { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-bottom: 20px; }
+.auth-tab { padding: 8px 16px; cursor: pointer; border: 1px solid #4a5568; border-radius: 20px; background-color: transparent; color: #a0aec0; font-weight: 500; transition: all 0.2s; }
+.auth-tab:hover { background-color: #4a5568; color: white; }
+.auth-tab.active { background-color: #1193d4; border-color: #1193d4; color: white; }
+.auth-form { display: flex; flex-direction: column; gap: 1.25rem; text-align: left; }
+.auth-form h3 { text-align: center; font-size: 1.25rem; font-weight: 600; margin-bottom: 0.5rem; }
+.auth-form input, .auth-form select, .auth-form textarea { width: 100%; padding: 12px; box-sizing: border-box; border-radius: 8px; border: 1px solid #718096; background-color: rgba(26, 32, 44, 0.8); color: white; font-size: 1rem; }
+.auth-form button { padding: 12px 20px; border-radius: 8px; border: none; background-color: #1193d4; color: white; font-size: 1rem; font-weight: bold; cursor: pointer; transition: background-color 0.2s; }
+.error-message { color: #ff4d4d; font-size: 0.9rem; text-align: center; }
+
+/* --- Dashboard Styles --- */
+.dashboard-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 30px; padding-bottom: 20px; border-bottom: 1px solid #4a5568; }
+.dashboard-header h2 { font-size: 1.875rem; font-weight: 700; margin: 0; }
+.dashboard-header button { padding: 10px 18px; font-weight: 500; background-color: #1193d4; border: none; border-radius: 8px; color: white; cursor: pointer; }
+
+.section-title { font-size: 1.25rem; font-weight: 600; margin: 0 0 1rem 0; padding-bottom: 0.5rem; border-bottom: 1px solid #4a5568; display: flex; align-items: center; gap: 8px; }
+
+.form-card, .info-card { background-color: #2d3748; padding: 1.5rem; border-radius: 12px; margin-bottom: 2rem; border: 1px solid #4a5568; }
+.form-card input, .form-card textarea, .form-card select { width: 100%; padding: 12px; box-sizing: border-box; border-radius: 8px; border: 1px solid #718096; background-color: #1a202c; color: white; font-size: 1rem; margin-top: 0.25rem; margin-bottom: 1rem; }
+.form-card label { font-weight: 500; font-size: 0.875rem; color: #a0aec0; }
+.form-card button { width: 100%; padding: 12px 20px; border-radius: 8px; border: none; background-color: #1193d4; color: white; font-size: 1rem; font-weight: bold; cursor: pointer; }
+.form-card button:disabled { background-color: #4a5568; cursor: not-allowed; }
+
+.info-card p { margin: 10px 0; display: grid; grid-template-columns: 120px 1fr; gap: 10px; align-items: center; }
+.info-card p strong { color: #a0aec0; font-weight: 500; }
+.info-card ul { list-style: none; padding: 0; }
+.info-card li { padding: 0.5rem 0; border-bottom: 1px solid #4a5568; }
+.info-card li:last-child { border-bottom: none; }
+
+.records-list ul { list-style: none; padding: 0; }
+.records-list li { background-color: #1a202c; padding: 1rem; border-radius: 8px; margin-bottom: 10px; border: 1px solid #4a5568; transition: background-color 0.2s; }
+.records-list li:hover { background-color: #4a5568; }
+
+.profile-editor-overlay { position: fixed; top: 0; left: 0; right: 0; bottom: 0; background-color: rgba(0, 0, 0, 0.7); display: flex; align-items: center; justify-content: center; z-index: 1000; }
+.profile-editor-content { background-color: #1e1e1e; padding: 2rem; border-radius: 12px; border: 1px solid #333; width: 90%; max-width: 600px; }
+
+.gov-dashboard-header { background-color: #2d3748; padding: 2rem; border-radius: 12px; margin-bottom: 2rem; background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('./assets/kerala-background.jpg'); background-size: cover; background-position: center; }
+.kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem; }
+.kpi-card { background-color: #2d3748; padding: 1.5rem; border-radius: 12px; border: 1px solid #4a5568; }
+.kpi-card h4 { margin: 0 0 0.5rem 0; font-weight: 500; color: #a0aec0; font-size: 1rem; }
+.kpi-card .kpi-number { font-size: 2.5rem; font-weight: 700; color: white; }
+.kpi-card .kpi-subtitle { font-size: 0.9rem; color: #718096; }
+
+.bar-chart { margin-top: 1rem; }
+.bar-item { display: flex; align-items: center; margin-bottom: 0.75rem; }
+.bar-label { width: 150px; flex-shrink: 0; font-size: 0.9rem; color: #a0aec0; }
+.bar { height: 24px; background-color: #1193d4; border-radius: 4px; display: flex; align-items: center; padding-left: 8px; color: white; min-width: 30px; transition: width 0.5s ease-in-out; }
+.bar-count { font-size: 0.8rem; font-weight: bold; }
